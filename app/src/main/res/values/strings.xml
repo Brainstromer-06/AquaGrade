@@ -1,0 +1,15 @@
+<resources>
+<string name="app_name">AquaGrade</string>
+<string name="fish_icon_content_desc">Fish Icon</string>
+<string name="welcome_tagline">"Quality you can trust, freshness you can taste"</string>
+<string name="welcome_title">Welcome to FreshFish</string>
+<string name="welcome_description">Your trusted companion for assessing fish freshness using professional organoleptic testing methods</string>
+<string name="get_started">Get Started</string>
+<string name="learn_more">Learn More</string>
+<string name="assessment">Professional Assessment</string>
+<string name="assessment_icon_content_desc">Professional Assessment Icon</string>
+<string name="instant_results">Instant Results</string>
+<string name="instant_results_icon_content_desc">Instant Results Icon</string>
+<string name="save_history">Save History</string>
+<string name="save_history_icon_content_desc">Save History Icon</string>
+</resources>
